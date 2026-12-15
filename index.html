@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ASHIK FASHION | আশিক ফ্যাশন — এলিফ্যান্ট রোডের প্রিমিয়াম ব্লেজার ও স্যুট কালেকশন</title>
-  <meta name="description" content="Ashik Fashion - জহির এসি মার্কেট, নিউ এলিফ্যান্ট রোড, ঢাকা-১২০৫। প্রিমিয়াম ফর্মাল ব্লেজার ৳১,৮০০, ২-পিস স্যুট ৳২,৯৯৯ ও স্পেশাল স্যুট কালেকশন ৳৩,৯৯৯। ১-ক্লিকে সরাসরি হোয়াটসঅ্যাপে মেজারমেন্টসহ অর্ডার করুন।">
+  <meta name="description" content="Ashik Fashion - জহির এসি মার্কেট, এলিফ্যান্ট রোড, ঢাকা। প্রিমিয়াম ফর্মাল ব্লেজার ৳১,৮০০, ২-পিস স্যুট ৳২,৯৯৯ ও স্পেশাল স্যুট কালেকশন ৳৩,৯৯৯। ১-ক্লিকে সরাসরি হোয়াটসঅ্যাপে মেজারমেন্টসহ অর্ডার করুন।">
   <link rel="icon" href="images/logo_ashik.svg">
 
   <!-- Google Fonts: Cinzel, Hind Siliguri, Plus Jakarta Sans -->
@@ -90,7 +90,7 @@
 
   <!-- Top Showroom Announcement Strip -->
   <div class="bg-[#0F172A] text-white text-[11px] sm:text-xs py-2 px-3 text-center font-semibold tracking-wide">
-    <span>👔 জহির এসি মার্কেট, নিউ এলিফ্যান্ট রোড • ব্লেজার ১,৮০০৳ | ২-পিস ২,৯৯৯৳ | স্পেশাল ৩,৯৯৯৳ • ক্যাশ অন ডেলিভারি</span>
+    <span>👔 জহির এসি মার্কেট, এলিফ্যান্ট রোড • ব্লেজার ১,৮০০৳ | ২-পিস ২,৯৯৯৳ | স্পেশাল ৩,৯৯৯৳ • ক্যাশ অন ডেলিভারি</span>
   </div>
 
   <!-- Sticky Header -->
@@ -158,8 +158,8 @@
 
         <!-- Interactive Showroom Gallery (Left Column) -->
         <div class="lg:col-span-6 flex flex-col gap-3">
-          <div onclick="openHeroLightbox()" class="relative aspect-[3/4] bg-[#F7F6F2] rounded-2xl overflow-hidden border border-slate-200 cursor-zoom-in group">
-            <img id="mainSpotlightImg" src="images/real_suit_navy_jacquard.webp" alt="Ashik Fashion Suit Showcase" class="w-full h-full object-cover transition duration-200 group-hover:scale-[1.01]" loading="eager">
+          <div onclick="openHeroLightbox()" class="relative aspect-[4/5] bg-[#DFDDD7] rounded-2xl overflow-hidden border border-slate-200 cursor-zoom-in group">
+            <img id="mainSpotlightImg" src="images/navy-pattern-suit.webp" alt="Ashik Fashion Suit Showcase" class="w-full h-full object-cover transition duration-200 group-hover:scale-[1.01]" loading="eager">
 
             <div id="spotlightBadge" class="absolute top-3 left-3 bg-[#0F172A] text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-sm">
               ২-পিস পার্টি ও কর্পোরেট
@@ -172,26 +172,30 @@
             </div>
           </div>
 
-          <!-- 5-Way Showroom Thumbnail Switcher -->
-          <div class="grid grid-cols-5 gap-1.5 sm:gap-2" id="spotlightThumbGrid">
-            <button type="button" onclick="switchSpotlight(0, this)" class="spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative">
-              <img src="images/real_blazer_ash.webp" alt="Ash Grey Blazer" class="w-full h-full object-cover" loading="eager">
+          <!-- 6-Way Showroom Studio Thumbnail Switcher -->
+          <div class="grid grid-cols-6 gap-1 sm:gap-1.5" id="spotlightThumbGrid">
+            <button type="button" onclick="switchSpotlight(0, this)" class="spotlight-thumb aspect-[4/5] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative bg-[#DFDDD7]">
+              <img src="images/royal-blue-blazer.webp" alt="Royal Blue Blazer" class="w-full h-full object-cover" loading="eager">
               <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/85 py-0.5 text-[9px] text-white font-bold text-center">৳১,৮০০</div>
             </button>
-            <button type="button" onclick="switchSpotlight(3, this)" class="spotlight-thumb active-thumb aspect-[3/4] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative">
-              <img src="images/real_suit_navy_jacquard.webp" alt="Navy Jacquard 2-Piece" class="w-full h-full object-cover" loading="eager">
+            <button type="button" onclick="switchSpotlight(1, this)" class="spotlight-thumb aspect-[4/5] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative bg-[#DFDDD7]">
+              <img src="images/navy-double-breasted.webp" alt="Navy Double-Breasted Blazer" class="w-full h-full object-cover" loading="eager">
+              <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/85 py-0.5 text-[9px] text-white font-bold text-center">৳১,৮০০</div>
+            </button>
+            <button type="button" onclick="switchSpotlight(2, this)" class="spotlight-thumb active-thumb aspect-[4/5] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative bg-[#DFDDD7]">
+              <img src="images/navy-pattern-suit.webp" alt="Navy Jacquard 2-Piece" class="w-full h-full object-cover" loading="eager">
               <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/85 py-0.5 text-[9px] text-white font-bold text-center">৳২,৯৯৯</div>
             </button>
-            <button type="button" onclick="switchSpotlight(4, this)" class="spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative">
-              <img src="images/real_suit_charcoal.webp" alt="Charcoal 2-Piece" class="w-full h-full object-cover" loading="eager">
+            <button type="button" onclick="switchSpotlight(3, this)" class="spotlight-thumb aspect-[4/5] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative bg-[#DFDDD7]">
+              <img src="images/grey-shawl-suit.webp" alt="Charcoal Shawl 2-Piece" class="w-full h-full object-cover" loading="eager">
               <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/85 py-0.5 text-[9px] text-white font-bold text-center">৳২,৯৯৯</div>
             </button>
-            <button type="button" onclick="switchSpotlight(6, this)" class="spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative">
-              <img src="images/real_designer_db_navy.webp" alt="Double-Breasted Designer" class="w-full h-full object-cover" loading="eager">
+            <button type="button" onclick="switchSpotlight(4, this)" class="spotlight-thumb aspect-[4/5] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative bg-[#DFDDD7]">
+              <img src="images/beige-check-suit.webp" alt="Beige Check Wedding Suit" class="w-full h-full object-cover" loading="eager">
               <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/85 py-0.5 text-[9px] text-white font-bold text-center">৳৩,৯৯৯</div>
             </button>
-            <button type="button" onclick="switchSpotlight(7, this)" class="spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative">
-              <img src="images/real_wedding_silver.webp" alt="Silver Herringbone Wedding Suit" class="w-full h-full object-cover" loading="eager">
+            <button type="button" onclick="switchSpotlight(5, this)" class="spotlight-thumb aspect-[4/5] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative bg-[#DFDDD7]">
+              <img src="images/sky-check-suit.webp" alt="Sky Check Reception Suit" class="w-full h-full object-cover" loading="eager">
               <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/85 py-0.5 text-[9px] text-white font-bold text-center">৳৩,৯৯৯</div>
             </button>
           </div>
@@ -314,7 +318,7 @@
     </div>
   </section>
 
-  <!-- Complete 9-Item Real Collection Grid -->
+  <!-- Complete 6-Item Studio Collection Grid -->
   <section id="catalogSection" class="px-3.5 py-6 max-w-5xl mx-auto content-auto">
     <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-5">
       <div>
@@ -325,7 +329,7 @@
       <!-- Budget Filter Pills -->
       <div class="flex items-center gap-1.5 overflow-x-auto max-w-full pb-1 text-xs">
         <button type="button" onclick="filterCatalog('all', this)" class="cat-btn px-3 py-1.5 rounded-full bg-[#0F172A] text-white font-bold transition whitespace-nowrap">
-          সব কালেকশন (৯)
+          সব কালেকশন (৬)
         </button>
         <button type="button" onclick="filterCatalog('1800', this)" class="cat-btn px-3 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 font-semibold hover:border-[#B4863C] transition whitespace-nowrap">
           ৳১,৮০০ ব্লেজার
@@ -387,7 +391,7 @@
           </div>
           <h3 class="text-xl font-bold text-[#0F172A]">আশিক ফ্যাশন (Ashik Fashion)</h3>
           <p class="text-xs sm:text-sm text-slate-600 mt-1">
-            জহির এসি মার্কেট, নিউ এলিফ্যান্ট রোড, ঢাকা-১২০৫।
+            জহির এসি মার্কেট, এলিফ্যান্ট রোড, ঢাকা।
           </p>
           <div class="flex flex-wrap items-center gap-3 mt-2 text-xs text-slate-700 font-semibold">
             <span>⏰ প্রতিদিন সকাল ১০:০০ - রাত ৯:৩০</span>
@@ -410,7 +414,7 @@
 
   <!-- Attribution Footer -->
   <footer class="text-center py-6 text-xs text-slate-500 border-t border-slate-200 mt-2">
-    <p>© 2026 Ashik Fashion — জহির এসি মার্কেট, নিউ এলিফ্যান্ট রোড, ঢাকা-১২০৫।</p>
+    <p>© 2026 Ashik Fashion — জহির এসি মার্কেট, এলিফ্যান্ট রোড, ঢাকা।</p>
     <p class="mt-1 text-[11px]">
       Live Mobile Showcase by <a href="https://cryptowebbuild.com" target="_blank" class="text-[#9A6F2B] font-bold hover:underline">CryptoWebBuild.com</a> • 01977-052842
     </p>
@@ -483,18 +487,18 @@
   <script>
     const WA_PHONE = '8801784273389';
 
-    // 9 Distinct Real Showroom Items from Ashik Fashion (Zero Duplicate Images, Zero Invented Old Prices, Default Waist 34" aligned with Chest 40)
+    // 6 Distinct Studio-Finished Showroom Items from Ashik Fashion (Zero Duplicate Images, Zero Invented Old Prices, Default Waist 34" aligned with Chest 40)
     const products = [
       {
         id: 1,
         tier: '1800',
-        title: 'অ্যাশ গ্রে ক্লাসিক ফর্মাল ব্লেজার',
+        title: 'রয়্যাল নেভি ২-বাটন ফর্মাল ব্লেজার',
         included: 'সিঙ্গেল ব্লেজার • ডেইলি, ইউনিভার্সিটি ও কর্পোরেট ব্যবহারের জন্য',
         categoryLabel: '✨ সিঙ্গেল ব্লেজার',
         badge: 'সিঙ্গেল ব্লেজার',
         code: 'AF-101',
         price: '৳১,৮০০',
-        image: 'images/real_blazer_ash.webp',
+        image: 'images/royal-blue-blazer.webp',
         hasPant: false,
         selectedBlazer: '৪০',
         selectedWaist: 'প্রযোজ্য নয়'
@@ -502,33 +506,19 @@
       {
         id: 2,
         tier: '1800',
-        title: 'মিডনাইট নেভি সলিড ফর্মাল ব্লেজার',
-        included: 'সিঙ্গেল ব্লেজার • স্লিম-ফিট কাটিং ও পরিপাটি শোল্ডার ফিনিশ',
+        title: 'মিডনাইট ডাবল-ব্রেস্টেড পিনস্ট্রাইপ ব্লেজার',
+        included: 'সিঙ্গেল ব্লেজার • পিক-ল্যাপেল ও ৬-বাটন ডাবল-ব্রেস্টেড কাটিং',
         categoryLabel: '✨ সিঙ্গেল ব্লেজার',
-        badge: 'বাজেট বেস্টসেলার',
+        badge: 'ডাবল-ব্রেস্টেড ব্লেজার',
         code: 'AF-102',
         price: '৳১,৮০০',
-        image: 'images/real_blazer_navy.webp',
+        image: 'images/navy-double-breasted.webp',
         hasPant: false,
         selectedBlazer: '৪০',
         selectedWaist: 'প্রযোজ্য নয়'
       },
       {
         id: 3,
-        tier: '1800',
-        title: 'সল্ট-অ্যান্ড-পেপার টেক্সচার্ড ব্লেজার',
-        included: 'সিঙ্গেল ব্লেজার • স্মার্ট ক্যাজুয়াল ও অফিসিয়াল লুক',
-        categoryLabel: '✨ সিঙ্গেল ব্লেজার',
-        badge: 'টেক্সচার্ড ব্লেজার',
-        code: 'AF-103',
-        price: '৳১,৮০০',
-        image: 'images/real_blazer_textured.webp',
-        hasPant: false,
-        selectedBlazer: '৪০',
-        selectedWaist: 'প্রযোজ্য নয়'
-      },
-      {
-        id: 4,
         tier: '2999',
         title: 'নেভি ব্লু জ্যাকার্ড শাল-ল্যাপেল ২-পিস স্যুট',
         included: 'সেটে যা থাকছে: ডিজাইনার শাল-ল্যাপেল ব্লেজার + ম্যাচিং ফর্মাল ট্রাউজার',
@@ -536,87 +526,59 @@
         badge: '২-পিস পার্টি ও কর্পোরেট',
         code: 'AF-201',
         price: '৳২,৯৯৯',
-        image: 'images/real_suit_navy_jacquard.webp',
+        image: 'images/navy-pattern-suit.webp',
+        hasPant: true,
+        selectedBlazer: '৪০',
+        selectedWaist: '৩৪'
+      },
+      {
+        id: 4,
+        tier: '2999',
+        title: 'চারকোল গ্রে ফ্লোরাল-ল্যাপেল ২-পিস স্যুট',
+        included: 'সেটে যা থাকছে: টেক্সচার্ড শাল-ল্যাপেল ব্লেজার + ম্যাচিং ট্রাউজার',
+        categoryLabel: '✨ প্রিমিয়াম ২-পিস কালেকশন',
+        badge: '২-পিস অফিস ও ইভেন্ট',
+        code: 'AF-202',
+        price: '৳২,৯৯৯',
+        image: 'images/grey-shawl-suit.webp',
         hasPant: true,
         selectedBlazer: '৪০',
         selectedWaist: '৩৪'
       },
       {
         id: 5,
-        tier: '2999',
-        title: 'ডার্ক চারকোল শাল-ল্যাপেল ২-পিস স্যুট',
-        included: 'সেটে যা থাকছে: টেক্সচার্ড শাল-ল্যাপেল ব্লেজার + ম্যাচিং ট্রাউজার',
-        categoryLabel: '✨ প্রিমিয়াম ২-পিস কালেকশন',
-        badge: '২-পিস অফিস ও ইভেন্ট',
-        code: 'AF-202',
-        price: '৳২,৯৯৯',
-        image: 'images/real_suit_charcoal.webp',
+        tier: '3999',
+        title: 'বেইজ-আইভরি শাল-ল্যাপেল ওয়েডিং ২-পিস স্যুট',
+        included: 'স্পেশাল কালেকশন: আইভরি শাল-ল্যাপেল ব্লেজার + ম্যাচিং ট্রাউজার সেট',
+        categoryLabel: '👑 স্পেশাল ৩,৯৯৯৳ কালেকশন',
+        badge: 'ওয়েডিং সিগনেচার',
+        code: 'AF-301',
+        price: '৳৩,৯৯৯',
+        image: 'images/beige-check-suit.webp',
         hasPant: true,
         selectedBlazer: '৪০',
         selectedWaist: '৩৪'
       },
       {
         id: 6,
-        tier: '2999',
-        title: 'রয়্যাল ব্লু উইন্ডোপেন চেক ২-পিস স্যুট',
-        included: 'সেটে যা থাকছে: প্রিমিয়াম চেক ব্লেজার + ম্যাচিং স্লিম ট্রাউজার',
-        categoryLabel: '✨ প্রিমিয়াম ২-পিস কালেকশন',
-        badge: 'এক্সক্লুসিভ চেক ২-পিস',
-        code: 'AF-203',
-        price: '৳২,৯৯৯',
-        image: 'images/real_suit_blue_check.webp',
-        hasPant: true,
-        selectedBlazer: '৪০',
-        selectedWaist: '৩৪'
-      },
-      {
-        id: 7,
         tier: '3999',
-        title: 'মিডনাইট ডাবল-ব্রেস্টেড পিনস্ট্রাইপ স্পেশাল এডিশন',
-        included: 'স্পেশাল কালেকশন: ডাবল-ব্রেস্টেড ডিজাইনার স্যুট সেট (পার্টি ও এক্সিকিউটিভ)',
-        categoryLabel: '👑 স্পেশাল ৩,৯৯৯৳ কালেকশন',
-        badge: 'ডাবল-ব্রেস্টেড স্পেশাল',
-        code: 'AF-301',
-        price: '৳৩,৯৯৯',
-        image: 'images/real_designer_db_navy.webp',
-        hasPant: true,
-        selectedBlazer: '৪০',
-        selectedWaist: '৩৪'
-      },
-      {
-        id: 8,
-        tier: '3999',
-        title: 'সিলভার হেরিংবোন শাল-ল্যাপেল ওয়েডিং স্যুট',
-        included: 'স্পেশাল কালেকশন: ওয়েডিং শাল-ল্যাপেল ব্লেজার + ম্যাচিং ট্রাউজার সেট',
-        categoryLabel: '👑 স্পেশাল ৩,৯৯৯৳ কালেকশন',
-        badge: 'ওয়েডিং সিগনেচার',
-        code: 'AF-302',
-        price: '৳৩,৯৯৯',
-        image: 'images/real_wedding_silver.webp',
-        hasPant: true,
-        selectedBlazer: '৪০',
-        selectedWaist: '৩৪'
-      },
-      {
-        id: 9,
-        tier: '3999',
-        title: 'আইস-ব্লু জ্যাকার্ড শাল-ল্যাপেল পার্টি স্যুট',
+        title: 'স্কাই-ব্লু চেক জ্যাকার্ড পার্টি ২-পিস স্যুট',
         included: 'স্পেশাল কালেকশন: ইম্পোর্টেড টেক্সচার্ড ওয়েডিং ও রিসেপশন স্যুট সেট',
         categoryLabel: '👑 স্পেশাল ৩,৯৯৯৳ কালেকশন',
         badge: 'রিসেপশন ও পার্টি ড্রপ',
-        code: 'AF-303',
+        code: 'AF-302',
         price: '৳৩,৯৯৯',
-        image: 'images/real_wedding_iceblue.webp',
+        image: 'images/sky-check-suit.webp',
         hasPant: true,
         selectedBlazer: '৪০',
         selectedWaist: '৩৪'
       }
     ];
 
-    const heroThumbIndices = [0, 3, 4, 6, 7];
+    const heroThumbIndices = [0, 1, 2, 3, 4, 5];
 
     let heroState = {
-      productIndex: 3,
+      productIndex: 2,
       selectedBlazer: '৪০',
       selectedWaist: '৩৪'
     };
@@ -644,14 +606,14 @@
 
       const thumbs = document.querySelectorAll('.spotlight-thumb');
       thumbs.forEach(b => {
-        b.className = 'spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative';
+        b.className = 'spotlight-thumb aspect-[4/5] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative bg-[#DFDDD7]';
       });
       if (btn) {
-        btn.className = 'spotlight-thumb active-thumb aspect-[3/4] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative';
+        btn.className = 'spotlight-thumb active-thumb aspect-[4/5] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative bg-[#DFDDD7]';
       } else {
         const thumbPos = heroThumbIndices.indexOf(idx);
         if (thumbPos !== -1 && thumbs[thumbPos]) {
-          thumbs[thumbPos].className = 'spotlight-thumb active-thumb aspect-[3/4] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative';
+          thumbs[thumbPos].className = 'spotlight-thumb active-thumb aspect-[4/5] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative bg-[#DFDDD7]';
         }
       }
 
@@ -768,7 +730,7 @@
 
         return `
           <div class="atelier-card overflow-hidden flex flex-col justify-between bg-white">
-            <div onclick="openLightbox('${p.image}', '${safeTitle}')" class="relative aspect-[3/4] bg-[#F7F6F2] overflow-hidden cursor-zoom-in group">
+            <div onclick="openLightbox('${p.image}', '${safeTitle}')" class="relative aspect-[4/5] bg-[#DFDDD7] overflow-hidden cursor-zoom-in group">
               <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover group-hover:scale-[1.02] transition duration-200" loading="lazy">
               <div class="absolute top-2.5 left-2.5 bg-[#0F172A] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">
                 ${p.badge}
