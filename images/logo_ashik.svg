@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7D5AE"/>
+      <stop offset="50%" stop-color="#C7A94D"/>
+      <stop offset="100%" stop-color="#9A6F2B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#0F172A" stroke="url(#brass)" stroke-width="4"/>
+  <circle cx="60" cy="60" r="51" fill="none" stroke="url(#brass)" stroke-width="1" stroke-opacity="0.45"/>
+  <path d="M44 26 L52 20 L60 26 L68 20 L76 26 L73 34 L47 34 Z" fill="url(#brass)"/>
+  <text x="60" y="75" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="40" fill="url(#brass)" letter-spacing="2">AF</text>
+  <text x="60" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="8.5" fill="#E7D5AE" letter-spacing="2.2">ASHIK FASHION</text>
+</svg>
