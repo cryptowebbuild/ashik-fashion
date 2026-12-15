@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ASHIK FASHION | আশিক ফ্যাশন — এলিফ্যান্ট রোডের প্রিমিয়াম ব্লেজার ও স্যুট কালেকশন</title>
+  <meta name="description" content="Ashik Fashion - জহির এসি মার্কেট, নিউ এলিফ্যান্ট রোড, ঢাকা। প্রিমিয়াম ফর্মাল ব্লেজার ৳১,৮০০, ২-পিস স্যুট ৳২,৯৯৯ ও ৩-পিস রয়্যাল স্যুট ৳৩,৯৯৯। ১-ক্লিকে সরাসরি হোয়াটসঅ্যাপে মেজারমেন্টসহ অর্ডার করুন।">
+  <link rel="icon" href="images/logo_ashik.svg">
+
+  <!-- Google Fonts: Cinzel, Hind Siliguri, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#F7F6F2',
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155'
+            },
+            brass: {
+              50: '#FBF8F1',
+              100: '#F4ECDA',
+              200: '#E7D5AE',
+              500: '#B4863C',
+              600: '#9A6F2B',
+              700: '#7C571E'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            bengali: ['"Hind Siliguri"', 'sans-serif'],
+            serif: ['"Cinzel"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      background-color: #F7F6F2;
+      color: #0F172A;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .atelier-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.06);
+      border-radius: 1.25rem;
+    }
+
+    .solid-navbar {
+      background-color: #FFFFFF;
+      border-bottom: 1px solid #E5E7EB;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    .solid-bottom-bar {
+      background-color: #FFFFFF;
+      border-top: 1px solid #E5E7EB;
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+    }
+
+    .active-thumb {
+      border-color: #B4863C !important;
+      box-shadow: 0 0 0 2px rgba(180, 134, 60, 0.28) !important;
+    }
+
+    .content-auto {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 450px;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24 bg-[#F7F6F2] text-slate-900">
+
+  <!-- Top Showroom Announcement Strip -->
+  <div class="bg-[#0F172A] text-white text-[11px] sm:text-xs py-2 px-3 text-center font-semibold tracking-wide">
+    <span>👔 জহির এসি মার্কেট, এলিফ্যান্ট রোড • ব্লেজার ১,৮০০৳ | ২-পিস ২,৯৯৯৳ | ৩-পিস স্যুট ৩,৯৯৯৳ • ক্যাশ অন ডেলিভারি</span>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 solid-navbar px-3.5 py-2.5">
+    <div class="max-w-5xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border-2 border-[#B4863C] shadow-sm flex-shrink-0 bg-[#0F172A]">
+          <img src="images/logo_ashik.svg" alt="Ashik Fashion" class="w-full h-full object-cover">
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5">
+            <h1 class="text-sm sm:text-lg font-extrabold tracking-tight text-[#0F172A] font-serif leading-none whitespace-nowrap">
+              ASHIK FASHION
+            </h1>
+            <span class="text-[9px] sm:text-[10px] bg-amber-50 text-[#9A6F2B] border border-[#E7D5AE] px-1.5 py-0.5 rounded font-bold flex-shrink-0">
+              ডেমো
+            </span>
+          </div>
+          <p class="text-[10px] sm:text-[11px] text-slate-500 font-medium truncate mt-0.5">
+            জহির এসি মার্কেট • এলিফ্যান্ট রোড, ঢাকা
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <a href="tel:+8801784273389" class="hidden sm:inline-flex items-center gap-1 text-xs font-bold text-slate-700 hover:text-[#0F172A] px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-[#B4863C]"></i>
+          <span>01784-273389</span>
+        </a>
+        <a href="https://wa.me/8801784273389" target="_blank" class="inline-flex items-center gap-1 bg-[#16A34A] hover:bg-[#15803D] text-white px-2.5 sm:px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold shadow-sm transition active:scale-95">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5 fill-white"></i>
+          <span>অর্ডার<span class="hidden sm:inline"> করুন</span></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="px-3.5 pt-5 pb-6 max-w-5xl mx-auto">
+    <!-- Clean Editorial Headline -->
+    <div class="text-center mb-5">
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#0F172A] leading-tight">
+        জহির এসি মার্কেটের নিজস্ব ব্লেজার ও প্রিমিয়াম স্যুট কালেকশন
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-xl mx-auto leading-relaxed">
+        বারবার ইনবক্সে সাইজ জিজ্ঞেস করার ঝামেলা ছাড়াই—নিচের থেকে আপনার পছন্দের ব্লেজার বা স্যুটের রঙ, বুক সাইজ (৩৬–৪৬) ও প্যান্টের কোমর (৩০–৪০) সিলেক্ট করে ১-ক্লিকে হোয়াটসঅ্যাপে বুকিং মেমো পাঠান।
+      </p>
+
+      <!-- 3 Quick Tier Jumps -->
+      <div class="flex flex-wrap items-center justify-center gap-2 mt-4">
+        <button type="button" onclick="selectHeroByTier('1800')" class="tier-pill px-3.5 py-1.5 rounded-full text-xs font-bold border border-slate-300 bg-white text-slate-800 hover:border-[#B4863C] transition shadow-xs">
+          সিঙ্গেল ব্লেজার — ৳১,৮০০
+        </button>
+        <button type="button" onclick="selectHeroByTier('2999')" class="tier-pill px-3.5 py-1.5 rounded-full text-xs font-bold border border-[#B4863C] bg-[#0F172A] text-white transition shadow-sm">
+          ২-পিস স্যুট সেট — ৳২,৯৯৯
+        </button>
+        <button type="button" onclick="selectHeroByTier('3999')" class="tier-pill px-3.5 py-1.5 rounded-full text-xs font-bold border border-slate-300 bg-white text-slate-800 hover:border-[#B4863C] transition shadow-xs">
+          ৩-পিস রয়্যাল স্যুট — ৳৩,৯৯৯
+        </button>
+      </div>
+    </div>
+
+    <!-- Spotlight Product Configurator Card -->
+    <div class="atelier-card p-4 sm:p-6 bg-white">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-start">
+
+        <!-- Interactive Studio Gallery (Left Column) -->
+        <div class="lg:col-span-6 flex flex-col gap-3">
+          <div class="relative aspect-[3/4] bg-[#F7F6F2] rounded-2xl overflow-hidden border border-slate-200">
+            <img id="mainSpotlightImg" src="images/suit_navy_shawl.webp" alt="Ashik Fashion Suit Showcase" class="w-full h-full object-cover transition-opacity duration-200" loading="eager">
+
+            <div id="spotlightBadge" class="absolute top-3 left-3 bg-[#0F172A] text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-sm">
+              ২-পিস পার্টি ও কর্পোরেট সেট
+            </div>
+            <div id="spotlightCode" class="absolute bottom-3 right-3 bg-white/95 text-[#0F172A] text-xs font-sans font-bold px-2.5 py-1 rounded-lg border border-slate-200 shadow-sm">
+              #AF-201
+            </div>
+          </div>
+
+          <!-- 5-Way Studio Thumbnails -->
+          <div class="grid grid-cols-5 gap-1.5 sm:gap-2" id="spotlightThumbGrid">
+            <button type="button" onclick="switchSpotlight(0, this)" class="spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative">
+              <img src="images/blazer_grey.webp" alt="Steel Grey Blazer" class="w-full h-full object-cover" loading="eager">
+              <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/80 py-0.5 text-[9px] text-white font-bold text-center">৳১,৮০০</div>
+            </button>
+            <button type="button" onclick="switchSpotlight(1, this)" class="spotlight-thumb active-thumb aspect-[3/4] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative">
+              <img src="images/suit_navy_shawl.webp" alt="Midnight Navy Suit" class="w-full h-full object-cover" loading="eager">
+              <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/80 py-0.5 text-[9px] text-white font-bold text-center">৳২,৯৯৯</div>
+            </button>
+            <button type="button" onclick="switchSpotlight(2, this)" class="spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative">
+              <img src="images/suit_charcoal_2pc.webp" alt="Charcoal 2-Piece Suit" class="w-full h-full object-cover" loading="eager">
+              <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/80 py-0.5 text-[9px] text-white font-bold text-center">৳২,৯৯৯</div>
+            </button>
+            <button type="button" onclick="switchSpotlight(3, this)" class="spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative">
+              <img src="images/suit_black_3pc.webp" alt="Jet Black 3-Piece Suit" class="w-full h-full object-cover" loading="eager">
+              <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/80 py-0.5 text-[9px] text-white font-bold text-center">৳৩,৯৯৯</div>
+            </button>
+            <button type="button" onclick="switchSpotlight(4, this)" class="spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative">
+              <img src="images/blazer_midnight.webp" alt="Midnight Black Blazer" class="w-full h-full object-cover" loading="eager">
+              <div class="absolute inset-x-0 bottom-0 bg-[#0F172A]/80 py-0.5 text-[9px] text-white font-bold text-center">৳১,৮০০</div>
+            </button>
+          </div>
+          <p class="text-[11px] text-slate-400 text-center">
+            * এটি একটি লাইভ ডেমো প্রিভিউ — এখানে আপনার শোরুমের আসল ছবিগুলো বসানো হবে।
+          </p>
+        </div>
+
+        <!-- Configurator & Direct Order Controls (Right Column) -->
+        <div class="lg:col-span-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span id="heroCategoryTag" class="bg-amber-50 text-[#9A6F2B] border border-[#E7D5AE] text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+                ✨ প্রিমিয়াম ২-পিস কালেকশন
+              </span>
+              <span class="text-xs text-emerald-700 font-bold flex items-center gap-1">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span> রেডি স্টক
+              </span>
+            </div>
+
+            <h3 id="spotlightTitle" class="text-xl sm:text-2xl font-black text-[#0F172A] leading-tight">
+              এলিট রয়্যাল নেভি ২-পিস এক্সিকিউটিভ স্যুট
+            </h3>
+            <p id="spotlightIncluded" class="text-xs sm:text-sm text-[#9A6F2B] font-bold mt-0.5 mb-3.5">
+              সেটে যা থাকছে: ইটালিয়ান নেভি ফর্মাল ব্লেজার + ম্যাচিং স্লিম ট্রাউজার
+            </p>
+
+            <!-- Clean Price Box -->
+            <div class="bg-[#FBF8F1] border border-[#E7D5AE] rounded-2xl p-3.5 sm:p-4 mb-4 flex items-center justify-between">
+              <div>
+                <span id="priceLabel" class="text-xs text-slate-600 block font-medium">শ্যোরুম নির্ধারিত মূল্য</span>
+                <div class="flex items-baseline gap-2 mt-0.5">
+                  <span id="spotlightPrice" class="text-2xl sm:text-3xl font-black text-[#0F172A] font-sans">৳২,৯৯৯</span>
+                  <span id="spotlightOldPrice" class="text-xs sm:text-sm text-slate-400 line-through font-sans">৳৩,৬০০</span>
+                </div>
+              </div>
+              <div class="text-right">
+                <span class="inline-block bg-white border border-slate-200 text-[#0F172A] text-[11px] font-bold px-2.5 py-1 rounded-lg shadow-xs">
+                  অর্ডার কোড: <span id="spotlightCodeInline" class="font-sans">#AF-201</span>
+                </span>
+                <span class="text-[11px] text-slate-500 block mt-1">✓ শোরুমে ট্রায়াল সুবিধা</span>
+              </div>
+            </div>
+
+            <!-- Measurement Configurator (36-46 Chest & 30-40 Waist) -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 sm:p-4 mb-4 space-y-3.5">
+
+              <!-- 1. Blazer Chest Size (36-46) -->
+              <div>
+                <div class="flex items-center justify-between text-xs mb-2">
+                  <span class="font-bold text-[#0F172A] flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-[#B4863C]"></span> ১. ব্লেজার বডি সাইজ (Chest):
+                  </span>
+                  <button type="button" onclick="openSizeGuide()" class="text-[#9A6F2B] hover:underline flex items-center gap-1 font-bold text-[11px]">
+                    <i data-lucide="ruler" class="w-3.5 h-3.5"></i> সাইজ গাইড
+                  </button>
+                </div>
+                <div class="grid grid-cols-6 gap-1.5" id="heroBlazerSizeGrid">
+                  <button type="button" onclick="selectHeroBlazerSize('৩৬', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৩৬</button>
+                  <button type="button" onclick="selectHeroBlazerSize('৩৮', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৩৮</button>
+                  <button type="button" onclick="selectHeroBlazerSize('৪০', this)" class="py-2 rounded-xl border border-[#0F172A] bg-[#0F172A] text-white font-black transition text-center shadow-xs">৪০</button>
+                  <button type="button" onclick="selectHeroBlazerSize('৪২', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৪২</button>
+                  <button type="button" onclick="selectHeroBlazerSize('৪৪', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৪৪</button>
+                  <button type="button" onclick="selectHeroBlazerSize('৪৬', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৪৬</button>
+                </div>
+              </div>
+
+              <!-- 2. Pant Waist Selector (30-40) -->
+              <div id="heroPantSection">
+                <div class="flex items-center justify-between text-xs mb-2">
+                  <span class="font-bold text-[#0F172A] flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span> ২. প্যান্টের কোমর (Waist):
+                  </span>
+                  <span id="selectedWaistLabel" class="text-[11px] text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">কোমর: ৩২"</span>
+                </div>
+                <div class="grid grid-cols-6 gap-1.5" id="heroPantWaistGrid">
+                  <button type="button" onclick="selectHeroPantWaist('৩০', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৩০"</button>
+                  <button type="button" onclick="selectHeroPantWaist('৩২', this)" class="py-2 rounded-xl border border-emerald-600 bg-emerald-600 text-white font-black transition text-center shadow-xs">৩২"</button>
+                  <button type="button" onclick="selectHeroPantWaist('৩৪', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৩৪"</button>
+                  <button type="button" onclick="selectHeroPantWaist('৩৬', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৩৬"</button>
+                  <button type="button" onclick="selectHeroPantWaist('৩৮', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৩৮"</button>
+                  <button type="button" onclick="selectHeroPantWaist('৪০', this)" class="py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center">৪০"</button>
+                </div>
+              </div>
+
+              <!-- Live Booking Memo Summary Preview -->
+              <div class="bg-white border border-slate-200 rounded-xl p-2.5 text-[11px] text-slate-700 flex items-center justify-between gap-2">
+                <div class="truncate">
+                  <span class="font-bold text-[#0F172A]">নির্বাচিত মেমো:</span>
+                  <span id="liveMemoPreview">বডি ৪০ • কোমর ৩২" • ৳২,৯৯৯</span>
+                </div>
+                <span class="text-emerald-700 font-bold flex-shrink-0">রেডি ✓</span>
+              </div>
+            </div>
+
+            <!-- 1-Click Direct WhatsApp Booking CTA -->
+            <a id="heroWhatsAppBtn" href="#" target="_blank" class="w-full flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-bold py-3.5 px-4 rounded-xl text-sm shadow-md transition active:scale-95">
+              <i data-lucide="message-circle" class="w-4 h-4 fill-white"></i>
+              <span>হোয়াটসঅ্যাপে বুকিং মেমো পাঠান (01784-273389)</span>
+            </a>
+
+            <!-- Trust Row -->
+            <div class="grid grid-cols-3 gap-1 pt-3 mt-3 text-center text-[11px] text-slate-500 font-semibold border-t border-slate-100">
+              <div class="flex items-center justify-center gap-1">
+                <i data-lucide="truck" class="w-3.5 h-3.5 text-[#B4863C]"></i>
+                <span>হোম ডেলিভারি</span>
+              </div>
+              <div class="flex items-center justify-center gap-1">
+                <i data-lucide="check-circle" class="w-3.5 h-3.5 text-[#B4863C]"></i>
+                <span>দেখে পেমেন্ট</span>
+              </div>
+              <div class="flex items-center justify-center gap-1">
+                <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-[#B4863C]"></i>
+                <span>সাইজ এক্সচেঞ্জ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Tier Price Catalog Section -->
+  <section id="catalogSection" class="px-3.5 py-6 max-w-5xl mx-auto content-auto">
+    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-5">
+      <div>
+        <h3 class="text-xl sm:text-2xl font-bold text-[#0F172A]">সম্পূর্ণ কালেকশন ও মূল্য তালিকা</h3>
+        <p class="text-xs sm:text-sm text-slate-500">আপনার বাজেট অনুযায়ী সিঙ্গেল ব্লেজার, ২-পিস কিংবা ৩-পিস স্যুট বেছে নিন</p>
+      </div>
+
+      <!-- Budget Filter Pills -->
+      <div class="flex items-center gap-1.5 overflow-x-auto max-w-full pb-1 text-xs">
+        <button type="button" onclick="filterCatalog('all', this)" class="cat-btn px-3 py-1.5 rounded-full bg-[#0F172A] text-white font-bold transition whitespace-nowrap">
+          সব কালেকশন (৬)
+        </button>
+        <button type="button" onclick="filterCatalog('1800', this)" class="cat-btn px-3 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 font-semibold hover:border-[#B4863C] transition whitespace-nowrap">
+          ৳১,৮০০ ব্লেজার
+        </button>
+        <button type="button" onclick="filterCatalog('2999', this)" class="cat-btn px-3 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 font-semibold hover:border-[#B4863C] transition whitespace-nowrap">
+          ৳২,৯৯৯ ২-পিস
+        </button>
+        <button type="button" onclick="filterCatalog('3999', this)" class="cat-btn px-3 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 font-semibold hover:border-[#B4863C] transition whitespace-nowrap">
+          ৳৩,৯৯৯ ৩-পিস
+        </button>
+      </div>
+    </div>
+
+    <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+  </section>
+
+  <!-- Tailoring & Quality Highlights -->
+  <section class="px-3.5 py-6 max-w-5xl mx-auto content-auto">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+      <div class="atelier-card p-4 bg-white">
+        <div class="w-10 h-10 rounded-full bg-[#FBF8F1] border border-[#E7D5AE] flex items-center justify-center text-[#9A6F2B] mb-2.5">
+          <i data-lucide="scissors" class="w-5 h-5"></i>
+        </div>
+        <h4 class="text-sm font-bold text-[#0F172A] mb-1">নিখুঁত স্লিম ও রেগুলার কাটিং</h4>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          বুক ৩৬ থেকে ৪৬ পর্যন্ত প্রতিটি সাইজের শোল্ডার ও আর্মহোল পরিপাটিভাবে ফিনিশড—যাতে পরা মাত্রই স্মার্ট লুক আসে।
+        </p>
+      </div>
+
+      <div class="atelier-card p-4 bg-white">
+        <div class="w-10 h-10 rounded-full bg-[#FBF8F1] border border-[#E7D5AE] flex items-center justify-center text-[#9A6F2B] mb-2.5">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+        </div>
+        <h4 class="text-sm font-bold text-[#0F172A] mb-1">প্রিমিয়াম সুটিং ফেব্রিক</h4>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          সারাদিন পরলেও সহজে ভাঁজ পড়ে না, ধোয়া বা ড্রাই-ওয়াশের পরও রঙ ও গ্লেজ অটুট থাকে।
+        </p>
+      </div>
+
+      <div class="atelier-card p-4 bg-white">
+        <div class="w-10 h-10 rounded-full bg-[#FBF8F1] border border-[#E7D5AE] flex items-center justify-center text-[#9A6F2B] mb-2.5">
+          <i data-lucide="map-pin" class="w-5 h-5"></i>
+        </div>
+        <h4 class="text-sm font-bold text-[#0F172A] mb-1">এলিফ্যান্ট রোড শোরুম গ্যারান্টি</h4>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          অনলাইনে অর্ডারের পাশাপাশি সরাসরি জহির এসি মার্কেটের শোরুমে এসে ট্রায়াল দিয়ে নেওয়ার সুযোগ।
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showroom Location Card -->
+  <section class="px-3.5 py-5 max-w-5xl mx-auto content-auto">
+    <div class="atelier-card p-5 sm:p-7 bg-white">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div>
+          <div class="inline-flex items-center gap-1.5 text-[#9A6F2B] text-xs font-bold mb-1">
+            <i data-lucide="store" class="w-4 h-4"></i> সরাসরি শোরুমে আসুন
+          </div>
+          <h3 class="text-xl font-bold text-[#0F172A]">আশিক ফ্যাশন (Ashik Fashion)</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            জহির এসি মার্কেট, নিউ এলিফ্যান্ট রোড, ঢাকা-১২০৫।
+          </p>
+          <div class="flex flex-wrap items-center gap-3 mt-2 text-xs text-slate-700 font-semibold">
+            <span>⏰ সকাল ১০:০০ - রাত ৯:৩০</span>
+            <span class="font-sans text-[#9A6F2B]">📞 +880 1784-273389</span>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-2 w-full md:w-auto">
+          <a href="tel:+8801784273389" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-[#0F172A] border border-slate-300 px-4 py-2.5 rounded-xl text-xs font-bold transition">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>কল করুন</span>
+          </a>
+          <a href="https://wa.me/8801784273389" target="_blank" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 bg-[#16A34A] hover:bg-[#15803D] text-white px-4 py-2.5 rounded-xl text-xs font-bold shadow-sm transition">
+            <i data-lucide="message-circle" class="w-4 h-4 fill-white"></i>
+            <span>WhatsApp মেসেজ</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Attribution Footer -->
+  <footer class="text-center py-6 text-xs text-slate-500 border-t border-slate-200 mt-2">
+    <p>© 2026 Ashik Fashion — জহির এসি মার্কেট, এলিফ্যান্ট রোড, ঢাকা।</p>
+    <p class="mt-1 text-[11px]">
+      Live Mobile Showcase by <a href="https://cryptowebbuild.com" target="_blank" class="text-[#9A6F2B] font-bold hover:underline">CryptoWebBuild.com</a> • 01977-052842
+    </p>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="fixed bottom-0 left-0 right-0 z-40 solid-bottom-bar p-2.5 md:hidden">
+    <div class="flex items-center gap-2 max-w-md mx-auto">
+      <a href="tel:+8801784273389" class="flex-1 flex items-center justify-center gap-1 bg-slate-100 border border-slate-300 text-[#0F172A] py-2.5 rounded-xl text-xs font-bold active:scale-95 transition">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        <span>কল</span>
+      </a>
+      <a id="stickyOrderBtn" href="#" target="_blank" class="flex-[3] flex items-center justify-center gap-1.5 bg-[#16A34A] text-white py-2.5 rounded-xl text-xs font-bold shadow-sm active:scale-95 transition">
+        <i data-lucide="message-circle" class="w-4 h-4 fill-white"></i>
+        <span>WhatsApp অর্ডার (01784-273389)</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div id="sizeModal" class="fixed inset-0 z-50 bg-slate-950/70 hidden items-center justify-center p-3" onclick="if(event.target===this) closeSizeGuide()">
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 max-w-sm w-full text-center relative shadow-2xl">
+      <button type="button" onclick="closeSizeGuide()" class="absolute top-3 right-3 text-slate-400 hover:text-slate-800 p-1">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <h4 class="text-base font-bold text-[#0F172A] mb-1">ব্লেজার ও প্যান্ট সাইজ চার্ট (ইঞ্চি)</h4>
+      <p class="text-xs text-slate-500 mb-3">ব্লেজার বুক সাইজ ৩৬–৪৬ ও প্যান্ট কোমর ৩০–৪০</p>
+      <table class="w-full text-xs text-left border-collapse">
+        <thead>
+          <tr class="border-b border-[#E7D5AE] bg-[#FBF8F1] text-[#0F172A]">
+            <th class="py-1.5 px-2">ব্লেজার সাইজ</th>
+            <th class="py-1.5 px-2">বুক (Chest)</th>
+            <th class="py-1.5 px-2">সম্ভাব্য প্যান্ট</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100 text-slate-700">
+          <tr><td class="py-1.5 px-2 font-bold">৩৬</td><td class="py-1.5 px-2">৩৬" (S)</td><td class="py-1.5 px-2">৩০"</td></tr>
+          <tr><td class="py-1.5 px-2 font-bold">৩৮</td><td class="py-1.5 px-2">৩৮" (M)</td><td class="py-1.5 px-2">৩২"</td></tr>
+          <tr><td class="py-1.5 px-2 font-bold">৪০</td><td class="py-1.5 px-2">৪০" (L)</td><td class="py-1.5 px-2">৩৪"</td></tr>
+          <tr><td class="py-1.5 px-2 font-bold">৪২</td><td class="py-1.5 px-2">৪২" (XL)</td><td class="py-1.5 px-2">৩৬"</td></tr>
+          <tr><td class="py-1.5 px-2 font-bold">৪৪</td><td class="py-1.5 px-2">৪৪" (XXL)</td><td class="py-1.5 px-2">৩৮"</td></tr>
+          <tr><td class="py-1.5 px-2 font-bold">৪৬</td><td class="py-1.5 px-2">৪৬" (3XL)</td><td class="py-1.5 px-2">৪০"</td></tr>
+        </tbody>
+      </table>
+      <p class="text-[11px] text-[#9A6F2B] font-semibold mt-3">আপনি চাইলে ব্লেজার ও প্যান্টের মাপ আলাদাভাবে সিলেক্ট করতে পারবেন।</p>
+    </div>
+  </div>
+
+  <script>
+    const WA_PHONE = '8801784273389';
+
+    const products = [
+      {
+        id: 1,
+        tier: '1800',
+        title: 'স্টিল গ্রে ক্লাসিক ফর্মাল ব্লেজার',
+        included: 'সিঙ্গেল ব্লেজার • ডেইলি, ইউনিভার্সিটি ও কর্পোরেট ব্যবহারের জন্য',
+        categoryLabel: '✨ সিঙ্গেল ব্লেজার',
+        badge: 'বাজেট বেস্টসেলার',
+        code: 'AF-101',
+        price: '৳১,৮০০',
+        oldPrice: '৳২,২০০',
+        image: 'images/blazer_grey.webp',
+        hasPant: false,
+        selectedBlazer: '৪০',
+        selectedWaist: 'প্রযোজ্য নয়'
+      },
+      {
+        id: 2,
+        tier: '2999',
+        title: 'এলিট রয়্যাল নেভি ২-পিস এক্সিকিউটিভ স্যুট',
+        included: 'সেটে যা থাকছে: ইটালিয়ান নেভি ফর্মাল ব্লেজার + ম্যাচিং স্লিম ট্রাউজার',
+        categoryLabel: '✨ প্রিমিয়াম ২-পিস কালেকশন',
+        badge: '২-পিস পার্টি ও অফিস',
+        code: 'AF-201',
+        price: '৳২,৯৯৯',
+        oldPrice: '৳৩,৬০০',
+        image: 'images/suit_navy_shawl.webp',
+        hasPant: true,
+        selectedBlazer: '৪০',
+        selectedWaist: '৩২'
+      },
+      {
+        id: 3,
+        tier: '2999',
+        title: 'চারকোল স্লেট ফর্মাল ব্লেজার ও ট্রাউজার সেট',
+        included: 'সেটে যা থাকছে: চারকোল টেক্সচার্ড ব্লেজার + ম্যাচিং ফর্মাল ট্রাউজার',
+        categoryLabel: '✨ প্রিমিয়াম ২-পিস কালেকশন',
+        badge: 'অফিস ও ইভেন্ট',
+        code: 'AF-202',
+        price: '৳২,৯৯৯',
+        oldPrice: '৳৩,৬০০',
+        image: 'images/suit_charcoal_2pc.webp',
+        hasPant: true,
+        selectedBlazer: '৪০',
+        selectedWaist: '৩২'
+      },
+      {
+        id: 4,
+        tier: '3999',
+        title: 'জেট ব্ল্যাক রয়্যাল ৩-পিস ওয়েডিং স্যুট',
+        included: 'কমপ্লিট ৩-পিস সেট: ব্লেজার + ৫-বাটন ম্যাচিং কটি/ভেস্ট + ট্রাউজার',
+        categoryLabel: '👑 রয়্যাল ৩-পিস কালেকশন',
+        badge: '৩-পিস কমপ্লিট সেট',
+        code: 'AF-301',
+        price: '৳৩,৯৯৯',
+        oldPrice: '৳৪,৮০০',
+        image: 'images/suit_black_3pc.webp',
+        hasPant: true,
+        selectedBlazer: '৪০',
+        selectedWaist: '৩২'
+      },
+      {
+        id: 5,
+        tier: '1800',
+        title: 'মিডনাইট ব্ল্যাক ইটালিয়ান স্লিম-ফিট ব্লেজার',
+        included: 'সিঙ্গেল ব্লেজার • পার্টি ও ফর্মাল মিটিংয়ের জন্য পারফেক্ট ফিনিশিং',
+        categoryLabel: '✨ সিঙ্গেল ব্লেজার',
+        badge: 'ব্লেজার কালেকশন',
+        code: 'AF-102',
+        price: '৳১,৮০০',
+        oldPrice: '৳২,২০০',
+        image: 'images/blazer_midnight.webp',
+        hasPant: false,
+        selectedBlazer: '৪০',
+        selectedWaist: 'প্রযোজ্য নয়'
+      },
+      {
+        id: 6,
+        tier: '3999',
+        title: 'এলিট নেভি ৩-পিস এক্সিকিউটিভ স্যুট',
+        included: 'কমপ্লিট ৩-পিস সেট: ব্লেজার + ম্যাচিং ভেস্ট/কটি + স্লিম ট্রাউজার',
+        categoryLabel: '👑 রয়্যাল ৩-পিস কালেকশন',
+        badge: 'ওয়েডিং স্পেশাল',
+        code: 'AF-302',
+        price: '৳৩,৯৯৯',
+        oldPrice: '৳৪,৮০০',
+        image: 'images/suit_navy_shawl.webp',
+        hasPant: true,
+        selectedBlazer: '৪০',
+        selectedWaist: '৩২'
+      }
+    ];
+
+    let heroState = {
+      productIndex: 1,
+      selectedBlazer: '৪০',
+      selectedWaist: '৩২'
+    };
+
+    function switchSpotlight(idx, btn) {
+      heroState.productIndex = idx;
+      const p = products[idx];
+      document.getElementById('mainSpotlightImg').src = p.image;
+      document.getElementById('spotlightBadge').innerText = p.badge;
+      document.getElementById('spotlightCode').innerText = '#' + p.code;
+      document.getElementById('spotlightCodeInline').innerText = '#' + p.code;
+      document.getElementById('heroCategoryTag').innerText = p.categoryLabel;
+      document.getElementById('spotlightTitle').innerText = p.title;
+      document.getElementById('spotlightIncluded').innerText = p.included;
+      document.getElementById('spotlightPrice').innerText = p.price;
+      document.getElementById('spotlightOldPrice').innerText = p.oldPrice;
+
+      const pantSection = document.getElementById('heroPantSection');
+      if (p.hasPant) {
+        pantSection.classList.remove('opacity-50', 'pointer-events-none');
+        document.getElementById('selectedWaistLabel').innerText = 'কোমর: ' + heroState.selectedWaist + '"';
+      } else {
+        pantSection.classList.add('opacity-50', 'pointer-events-none');
+        document.getElementById('selectedWaistLabel').innerText = 'সিঙ্গেল ব্লেজার (প্যান্ট ছাড়া)';
+      }
+
+      const thumbs = document.querySelectorAll('.spotlight-thumb');
+      thumbs.forEach(b => {
+        b.className = 'spotlight-thumb aspect-[3/4] rounded-xl overflow-hidden border border-slate-200 hover:border-[#B4863C] transition relative';
+      });
+      if (btn) {
+        btn.className = 'spotlight-thumb active-thumb aspect-[3/4] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative';
+      } else if (thumbs[idx]) {
+        thumbs[idx].className = 'spotlight-thumb active-thumb aspect-[3/4] rounded-xl overflow-hidden border-2 border-[#B4863C] transition relative';
+      }
+
+      updateTierPills(p.tier);
+      updateHeroOrderLinks();
+    }
+
+    function selectHeroByTier(tier) {
+      const idx = products.findIndex(p => p.tier === tier);
+      if (idx !== -1 && idx < 5) {
+        switchSpotlight(idx, null);
+      }
+    }
+
+    function updateTierPills(activeTier) {
+      const tiers = ['1800', '2999', '3999'];
+      document.querySelectorAll('.tier-pill').forEach((btn, i) => {
+        if (tiers[i] === activeTier) {
+          btn.className = 'tier-pill px-3.5 py-1.5 rounded-full text-xs font-bold border border-[#B4863C] bg-[#0F172A] text-white transition shadow-sm';
+        } else {
+          btn.className = 'tier-pill px-3.5 py-1.5 rounded-full text-xs font-bold border border-slate-300 bg-white text-slate-800 hover:border-[#B4863C] transition shadow-xs';
+        }
+      });
+    }
+
+    function selectHeroBlazerSize(size, btn) {
+      heroState.selectedBlazer = size;
+      document.getElementById('heroBlazerSizeGrid').querySelectorAll('button').forEach(b => {
+        b.className = 'py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center';
+      });
+      btn.className = 'py-2 rounded-xl border border-[#0F172A] bg-[#0F172A] text-white font-black transition text-center shadow-xs';
+      updateHeroOrderLinks();
+    }
+
+    function selectHeroPantWaist(waist, btn) {
+      heroState.selectedWaist = waist;
+      document.getElementById('selectedWaistLabel').innerText = 'কোমর: ' + waist + '"';
+      document.getElementById('heroPantWaistGrid').querySelectorAll('button').forEach(b => {
+        b.className = 'py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 transition text-center';
+      });
+      btn.className = 'py-2 rounded-xl border border-emerald-600 bg-emerald-600 text-white font-black transition text-center shadow-xs';
+      updateHeroOrderLinks();
+    }
+
+    function buildWhatsAppMemo(title, code, price, hasPant, blazerSize, waistSize) {
+      const pantLine = hasPant ? `\n• প্যান্টের কোমর: ${waistSize}"` : '';
+      return `আসসালামু আলাইকুম Ashik Fashion,\n\nআপনাদের অনলাইন শোকেস থেকে নিচের আইটেমটি বুকিং দিতে চাই:\n\n• মডেল: ${title}\n• কোড: #${code}\n• ব্লেজার সাইজ: ${blazerSize} (বুক)${pantLine}\n• মূল্য: ${price}\n\nস্টক ও ডেলিভারি কনফার্ম করবেন প্লিজ।`;
+    }
+
+    function updateHeroOrderLinks() {
+      const p = products[heroState.productIndex];
+      const memoSummary = p.hasPant
+        ? `বডি ${heroState.selectedBlazer} • কোমর ${heroState.selectedWaist}" • ${p.price}`
+        : `বডি ${heroState.selectedBlazer} (ব্লেজার) • ${p.price}`;
+      document.getElementById('liveMemoPreview').innerText = memoSummary;
+
+      const msg = buildWhatsAppMemo(p.title, p.code, p.price, p.hasPant, heroState.selectedBlazer, heroState.selectedWaist);
+      const url = 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent(msg);
+      document.getElementById('heroWhatsAppBtn').href = url;
+      document.getElementById('stickyOrderBtn').href = url;
+    }
+
+    function selectCatalogBlazer(id, size, btn) {
+      const p = products.find(item => item.id === id);
+      if (!p) return;
+      p.selectedBlazer = size;
+      btn.parentElement.querySelectorAll('button').forEach(b => {
+        b.className = 'py-1 rounded text-[11px] border border-slate-200 bg-white text-slate-700 font-bold';
+      });
+      btn.className = 'py-1 rounded text-[11px] border border-[#0F172A] bg-[#0F172A] text-white font-black';
+      refreshCardButton(p);
+    }
+
+    function selectCatalogWaist(id, waist, btn) {
+      const p = products.find(item => item.id === id);
+      if (!p) return;
+      p.selectedWaist = waist;
+      btn.parentElement.querySelectorAll('button').forEach(b => {
+        b.className = 'py-1 rounded text-[11px] border border-slate-200 bg-white text-slate-700 font-bold';
+      });
+      btn.className = 'py-1 rounded text-[11px] border border-emerald-600 bg-emerald-600 text-white font-black';
+      refreshCardButton(p);
+    }
+
+    function refreshCardButton(p) {
+      const btn = document.getElementById('cardWaBtn-' + p.id);
+      if (btn) {
+        const msg = buildWhatsAppMemo(p.title, p.code, p.price, p.hasPant, p.selectedBlazer, p.selectedWaist);
+        btn.href = 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent(msg);
+      }
+    }
+
+    function renderCatalog(items) {
+      const grid = document.getElementById('catalogGrid');
+      const blazerList = ['৩৬', '৩৮', '৪০', '৪২', '৪৪', '৪৬'];
+      const waistList = ['৩০', '৩২', '৩৪', '৩৬', '৩৮', '৪০'];
+
+      grid.innerHTML = items.map(p => {
+        const msg = buildWhatsAppMemo(p.title, p.code, p.price, p.hasPant, p.selectedBlazer, p.selectedWaist);
+        const waUrl = 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent(msg);
+
+        const pantMatrix = p.hasPant ? `
+          <div class="mt-2">
+            <span class="text-[10px] font-bold text-slate-600 block mb-1">প্যান্ট কোমর (ইঞ্চি):</span>
+            <div class="grid grid-cols-6 gap-1">
+              ${waistList.map(w => `
+                <button type="button" onclick="selectCatalogWaist(${p.id}, '${w}', this)" class="${w === p.selectedWaist ? 'border-emerald-600 bg-emerald-600 text-white font-black' : 'border-slate-200 bg-white text-slate-700 font-bold'} py-1 rounded text-[11px] border">${w}"</button>
+              `).join('')}
+            </div>
+          </div>
+        ` : `<p class="text-[10px] text-slate-500 mt-1.5 font-medium">✓ শুধু সিঙ্গেল ব্লেজার (স্লিম ও রেগুলার ফিট)</p>`;
+
+        return `
+          <div class="atelier-card overflow-hidden flex flex-col justify-between bg-white">
+            <div class="relative aspect-[3/4] bg-[#F7F6F2] overflow-hidden">
+              <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover" loading="lazy">
+              <div class="absolute top-2.5 left-2.5 bg-[#0F172A] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">
+                ${p.badge}
+              </div>
+              <div class="absolute top-2.5 right-2.5 bg-white/95 text-[#0F172A] text-[10px] font-sans font-bold px-2 py-0.5 rounded border border-slate-200">
+                #${p.code}
+              </div>
+            </div>
+
+            <div class="p-4 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 class="text-sm font-bold text-[#0F172A] line-clamp-1">${p.title}</h4>
+                <div class="flex items-baseline gap-2 mt-1 mb-2.5">
+                  <span class="text-lg font-black text-[#0F172A] font-sans">${p.price}</span>
+                  <span class="text-xs text-slate-400 line-through font-sans">${p.oldPrice}</span>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5 mb-3">
+                  <span class="text-[10px] font-bold text-slate-600 block mb-1">ব্লেজার বুক সাইজ:</span>
+                  <div class="grid grid-cols-6 gap-1">
+                    ${blazerList.map(s => `
+                      <button type="button" onclick="selectCatalogBlazer(${p.id}, '${s}', this)" class="${s === p.selectedBlazer ? 'border-[#0F172A] bg-[#0F172A] text-white font-black' : 'border-slate-200 bg-white text-slate-700 font-bold'} py-1 rounded text-[11px] border">${s}</button>
+                    `).join('')}
+                  </div>
+                  ${pantMatrix}
+                </div>
+              </div>
+
+              <a id="cardWaBtn-${p.id}" href="${waUrl}" target="_blank" class="w-full flex items-center justify-center gap-1.5 bg-[#16A34A] hover:bg-[#15803D] text-white font-bold py-2.5 px-3 rounded-xl text-xs shadow-xs transition active:scale-95">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5 fill-white"></i>
+                <span>WhatsApp-এ অর্ডার করুন</span>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function filterCatalog(tier, btn) {
+      document.querySelectorAll('.cat-btn').forEach(b => {
+        b.className = 'cat-btn px-3 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 font-semibold hover:border-[#B4863C] transition whitespace-nowrap';
+      });
+      btn.className = 'cat-btn px-3 py-1.5 rounded-full bg-[#0F172A] text-white font-bold transition whitespace-nowrap';
+
+      const filtered = tier === 'all' ? products : products.filter(p => p.tier === tier);
+      renderCatalog(filtered);
+    }
+
+    function openSizeGuide() {
+      const m = document.getElementById('sizeModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeSizeGuide() {
+      const m = document.getElementById('sizeModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    // Init
+    updateHeroOrderLinks();
+    renderCatalog(products);
+    lucide.createIcons();
+  </script>
+</body>
+</html>
