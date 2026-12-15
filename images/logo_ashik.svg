@@ -8,7 +8,9 @@
   </defs>
   <circle cx="60" cy="60" r="58" fill="#0F172A" stroke="url(#brass)" stroke-width="4"/>
   <circle cx="60" cy="60" r="51" fill="none" stroke="url(#brass)" stroke-width="1" stroke-opacity="0.45"/>
-  <path d="M44 26 L52 20 L60 26 L68 20 L76 26 L73 34 L47 34 Z" fill="url(#brass)"/>
-  <text x="60" y="75" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="40" fill="url(#brass)" letter-spacing="2">AF</text>
-  <text x="60" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="8.5" fill="#E7D5AE" letter-spacing="2.2">ASHIK FASHION</text>
+  <path d="M44 25 L52 19 L60 25 L68 19 L76 25 L73 33 L47 33 Z" fill="url(#brass)"/>
+  <path fill-rule="evenodd" d="M42.5 41 H47.5 L60 80 H63 V83 H51.5 V80 H54.5 L51.5 70 H38.5 L35.5 80 H38.5 V83 H27 V80 H30 L42.5 41 Z M45 48 L40 65 H50 Z" fill="url(#brass)"/>
+  <path d="M67 41 H93 V48 H90 V46 H76 V59.5 H86 V57.5 H88.5 V66.5 H86 V64.5 H76 V80 H79.5 V83 H67 V80 H70 V44 H67 Z" fill="url(#brass)"/>
+  <path d="M36 93 H55 L60 89 L65 93 H84" fill="none" stroke="url(#brass)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <circle cx="60" cy="95" r="2.2" fill="url(#brass)"/>
 </svg>
